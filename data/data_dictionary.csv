@@ -1,0 +1,11 @@
+feature,description,type
+student_id,Unique synthetic student ID,Identifier
+attendance,Attendance percentage,Input
+study_hours,Average daily study hours,Input
+assignment_completion,Assignment completion percentage,Input
+internal_marks,Internal assessment marks,Input
+previous_marks,Previous semester marks,Input
+participation,Class participation score,Input
+learning_consistency,Learning consistency score,Input
+final_marks,Final examination marks,Target
+performance_category,Category derived from final marks,Derived target

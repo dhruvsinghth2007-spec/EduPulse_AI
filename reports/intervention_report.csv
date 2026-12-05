@@ -1,0 +1,1001 @@
+student_id,final_marks,priority,high_actions,medium_actions,suggested_intervention
+STU0534,45.16,High,3,3,"Attendance, Study Habits, Internal Assessment"
+STU0037,48.09,High,3,2,"Attendance, Study Habits, Internal Assessment"
+STU0044,52.03,High,3,2,"Attendance, Study Habits, Internal Assessment"
+STU0470,57.28,High,3,2,"Attendance, Study Habits, Internal Assessment"
+STU0530,53.37,High,3,2,"Attendance, Study Habits, Internal Assessment"
+STU0581,59.07,High,3,2,"Attendance, Study Habits, Internal Assessment"
+STU0145,47.13,High,3,1,"Attendance, Study Habits, Internal Assessment"
+STU0167,62.85,High,3,1,"Attendance, Study Habits, Internal Assessment"
+STU0189,48.47,High,3,1,"Attendance, Study Habits, Internal Assessment"
+STU0192,46.36,High,3,1,"Attendance, Study Habits, Internal Assessment"
+STU0447,51.63,High,3,1,"Attendance, Study Habits, Internal Assessment"
+STU0732,60.94,High,3,1,"Attendance, Study Habits, Internal Assessment"
+STU0165,62.24,High,3,0,"Attendance, Study Habits, Internal Assessment"
+STU0486,38.99,High,3,0,"Attendance, Study Habits, Internal Assessment"
+STU0519,50.48,High,3,0,"Attendance, Study Habits, Internal Assessment"
+STU0588,49.72,High,3,0,"Attendance, Study Habits, Internal Assessment"
+STU0046,53.88,High,2,3,"Study Habits, Internal Assessment"
+STU0074,45.37,High,2,3,"Study Habits, Internal Assessment"
+STU0641,36.79,High,2,3,"Study Habits, Internal Assessment"
+STU0655,42.63,High,2,3,"Study Habits, Internal Assessment"
+STU0693,33.22,High,2,3,"Study Habits, Internal Assessment"
+STU0934,65.1,High,2,3,"Study Habits, Internal Assessment"
+STU0996,47.16,High,2,3,"Study Habits, Internal Assessment"
+STU0045,62.29,High,2,2,"Attendance, Study Habits"
+STU0054,41.71,High,2,2,"Study Habits, Internal Assessment"
+STU0066,52.05,High,2,2,"Study Habits, Internal Assessment"
+STU0168,39.27,High,2,2,"Study Habits, Internal Assessment"
+STU0180,44.87,High,2,2,"Study Habits, Internal Assessment"
+STU0195,51.84,High,2,2,"Attendance, Internal Assessment"
+STU0243,40.01,High,2,2,"Study Habits, Internal Assessment"
+STU0314,52.97,High,2,2,"Attendance, Study Habits"
+STU0331,47.87,High,2,2,"Study Habits, Internal Assessment"
+STU0335,53.91,High,2,2,"Attendance, Internal Assessment"
+STU0363,45.65,High,2,2,"Attendance, Study Habits"
+STU0367,59.56,High,2,2,"Study Habits, Internal Assessment"
+STU0379,44.16,High,2,2,"Study Habits, Internal Assessment"
+STU0393,47.65,High,2,2,"Study Habits, Internal Assessment"
+STU0394,62.31,High,2,2,"Attendance, Internal Assessment"
+STU0490,51.89,High,2,2,"Study Habits, Internal Assessment"
+STU0564,55.18,High,2,2,"Study Habits, Internal Assessment"
+STU0681,64.15,High,2,2,"Study Habits, Internal Assessment"
+STU0698,57.13,High,2,2,"Attendance, Internal Assessment"
+STU0039,57.82,High,2,1,"Study Habits, Internal Assessment"
+STU0057,53.84,High,2,1,"Attendance, Internal Assessment"
+STU0065,52.61,High,2,1,"Study Habits, Internal Assessment"
+STU0090,49.24,High,2,1,"Study Habits, Internal Assessment"
+STU0092,76.52,High,2,1,"Study Habits, Internal Assessment"
+STU0108,56.59,High,2,1,"Attendance, Study Habits"
+STU0123,46.69,High,2,1,"Study Habits, Internal Assessment"
+STU0127,69.29,High,2,1,"Attendance, Study Habits"
+STU0137,51.85,High,2,1,"Attendance, Study Habits"
+STU0177,48.72,High,2,1,"Study Habits, Internal Assessment"
+STU0196,61.33,High,2,1,"Study Habits, Internal Assessment"
+STU0198,55.6,High,2,1,"Attendance, Study Habits"
+STU0263,63.79,High,2,1,"Study Habits, Internal Assessment"
+STU0268,61.36,High,2,1,"Attendance, Study Habits"
+STU0270,55.91,High,2,1,"Attendance, Study Habits"
+STU0287,60.38,High,2,1,"Attendance, Study Habits"
+STU0320,51.95,High,2,1,"Study Habits, Internal Assessment"
+STU0330,68.67,High,2,1,"Attendance, Study Habits"
+STU0334,48.54,High,2,1,"Study Habits, Internal Assessment"
+STU0354,51.65,High,2,1,"Attendance, Study Habits"
+STU0357,70.87,High,2,1,"Attendance, Study Habits"
+STU0361,49.62,High,2,1,"Attendance, Internal Assessment"
+STU0370,65.7,High,2,1,"Attendance, Study Habits"
+STU0383,69.64,High,2,1,"Study Habits, Internal Assessment"
+STU0389,51.11,High,2,1,"Attendance, Study Habits"
+STU0410,56.77,High,2,1,"Study Habits, Internal Assessment"
+STU0428,48.81,High,2,1,"Study Habits, Internal Assessment"
+STU0437,66.19,High,2,1,"Study Habits, Internal Assessment"
+STU0454,61.64,High,2,1,"Attendance, Study Habits"
+STU0461,55.74,High,2,1,"Study Habits, Internal Assessment"
+STU0481,72.19,High,2,1,"Attendance, Study Habits"
+STU0482,68.75,High,2,1,"Attendance, Study Habits"
+STU0505,62.78,High,2,1,"Study Habits, Internal Assessment"
+STU0507,57.19,High,2,1,"Study Habits, Internal Assessment"
+STU0513,37.67,High,2,1,"Study Habits, Internal Assessment"
+STU0520,52.53,High,2,1,"Attendance, Study Habits"
+STU0542,53.44,High,2,1,"Study Habits, Internal Assessment"
+STU0579,54.44,High,2,1,"Attendance, Internal Assessment"
+STU0696,65.79,High,2,1,"Study Habits, Internal Assessment"
+STU0702,45.61,High,2,1,"Study Habits, Internal Assessment"
+STU0705,54.1,High,2,1,"Study Habits, Internal Assessment"
+STU0717,49.16,High,2,1,"Study Habits, Internal Assessment"
+STU0783,59.83,High,2,1,"Attendance, Study Habits"
+STU0829,53.89,High,2,1,"Study Habits, Internal Assessment"
+STU0839,50.32,High,2,1,"Study Habits, Internal Assessment"
+STU0847,54.82,High,2,1,"Study Habits, Internal Assessment"
+STU0858,60.49,High,2,1,"Attendance, Study Habits"
+STU0866,54.76,High,2,1,"Attendance, Study Habits"
+STU0874,55.01,High,2,1,"Study Habits, Internal Assessment"
+STU0882,62.84,High,2,1,"Study Habits, Internal Assessment"
+STU0898,47.26,High,2,1,"Study Habits, Internal Assessment"
+STU0908,44.12,High,2,1,"Attendance, Internal Assessment"
+STU0913,39.34,High,2,1,"Study Habits, Internal Assessment"
+STU0978,69.6,High,2,1,"Study Habits, Internal Assessment"
+STU0008,64.39,High,2,0,"Study Habits, Internal Assessment"
+STU0030,68.09,High,2,0,"Study Habits, Internal Assessment"
+STU0036,64.2,High,2,0,"Study Habits, Internal Assessment"
+STU0049,79.14,High,2,0,"Attendance, Study Habits"
+STU0053,59.05,High,2,0,"Study Habits, Internal Assessment"
+STU0062,46.39,High,2,0,"Attendance, Study Habits"
+STU0119,59.46,High,2,0,"Study Habits, Internal Assessment"
+STU0128,49.96,High,2,0,"Attendance, Study Habits"
+STU0156,57.42,High,2,0,"Attendance, Study Habits"
+STU0191,69.29,High,2,0,"Attendance, Study Habits"
+STU0229,67.86,High,2,0,"Study Habits, Internal Assessment"
+STU0231,57.53,High,2,0,"Study Habits, Internal Assessment"
+STU0273,54.78,High,2,0,"Attendance, Study Habits"
+STU0306,48.39,High,2,0,"Attendance, Study Habits"
+STU0317,67.66,High,2,0,"Study Habits, Internal Assessment"
+STU0322,54.64,High,2,0,"Attendance, Study Habits"
+STU0415,68.3,High,2,0,"Attendance, Study Habits"
+STU0416,57.04,High,2,0,"Attendance, Study Habits"
+STU0429,81.25,High,2,0,"Study Habits, Internal Assessment"
+STU0453,58.3,High,2,0,"Attendance, Study Habits"
+STU0479,74.08,High,2,0,"Attendance, Study Habits"
+STU0531,59.63,High,2,0,"Study Habits, Internal Assessment"
+STU0539,61.02,High,2,0,"Attendance, Study Habits"
+STU0543,62.31,High,2,0,"Attendance, Study Habits"
+STU0545,76.5,High,2,0,"Attendance, Study Habits"
+STU0558,61.38,High,2,0,"Attendance, Study Habits"
+STU0561,50.15,High,2,0,"Attendance, Study Habits"
+STU0585,60.44,High,2,0,"Study Habits, Internal Assessment"
+STU0594,56.32,High,2,0,"Attendance, Study Habits"
+STU0675,66.53,High,2,0,"Attendance, Study Habits"
+STU0700,44.07,High,2,0,"Study Habits, Internal Assessment"
+STU0710,67.26,High,2,0,"Attendance, Study Habits"
+STU0729,69.76,High,2,0,"Attendance, Study Habits"
+STU0733,61.75,High,2,0,"Attendance, Study Habits"
+STU0817,61.78,High,2,0,"Study Habits, Internal Assessment"
+STU0828,66.13,High,2,0,"Attendance, Study Habits"
+STU0864,73.14,High,2,0,"Attendance, Study Habits"
+STU0905,67.87,High,2,0,"Attendance, Study Habits"
+STU0911,70.18,High,2,0,"Study Habits, Internal Assessment"
+STU0932,67.79,High,2,0,"Attendance, Study Habits"
+STU0939,64.49,High,2,0,"Study Habits, Internal Assessment"
+STU0979,60.22,High,2,0,"Attendance, Study Habits"
+STU0236,49.0,High,1,3,Attendance
+STU0459,52.01,High,1,3,Study Habits
+STU0460,59.37,High,1,3,Internal Assessment
+STU0549,48.54,High,1,3,Study Habits
+STU0570,48.1,High,1,3,Study Habits
+STU0584,45.32,High,1,3,Attendance
+STU0688,59.51,High,1,3,Study Habits
+STU0709,57.97,High,1,3,Internal Assessment
+STU0758,57.26,High,1,3,Study Habits
+STU0005,64.31,High,1,2,Study Habits
+STU0024,66.19,High,1,2,Study Habits
+STU0063,55.05,High,1,2,Attendance
+STU0070,62.99,High,1,2,Study Habits
+STU0084,66.56,High,1,2,Internal Assessment
+STU0107,63.39,High,1,2,Internal Assessment
+STU0131,66.55,High,1,2,Internal Assessment
+STU0146,60.16,High,1,2,Study Habits
+STU0170,59.15,High,1,2,Internal Assessment
+STU0178,38.18,High,1,2,Internal Assessment
+STU0293,50.15,High,1,2,Attendance
+STU0318,51.71,High,1,2,Study Habits
+STU0326,72.59,High,1,2,Study Habits
+STU0327,55.93,High,1,2,Attendance
+STU0333,59.14,High,1,2,Internal Assessment
+STU0417,49.44,High,1,2,Study Habits
+STU0430,67.29,High,1,2,Study Habits
+STU0443,55.68,High,1,2,Internal Assessment
+STU0462,70.64,High,1,2,Attendance
+STU0466,76.13,High,1,2,Study Habits
+STU0473,47.29,High,1,2,Internal Assessment
+STU0475,57.63,High,1,2,Attendance
+STU0483,60.2,High,1,2,Study Habits
+STU0487,57.14,High,1,2,Internal Assessment
+STU0525,55.92,High,1,2,Attendance
+STU0526,54.08,High,1,2,Internal Assessment
+STU0533,53.7,High,1,2,Study Habits
+STU0593,57.29,High,1,2,Attendance
+STU0608,61.3,High,1,2,Attendance
+STU0610,66.96,High,1,2,Study Habits
+STU0614,58.9,High,1,2,Study Habits
+STU0619,56.77,High,1,2,Attendance
+STU0623,34.29,High,1,2,Internal Assessment
+STU0637,57.41,High,1,2,Study Habits
+STU0662,51.74,High,1,2,Internal Assessment
+STU0694,61.93,High,1,2,Study Habits
+STU0695,48.89,High,1,2,Study Habits
+STU0704,48.77,High,1,2,Study Habits
+STU0712,49.94,High,1,2,Internal Assessment
+STU0718,53.28,High,1,2,Study Habits
+STU0780,47.36,High,1,2,Study Habits
+STU0806,73.76,High,1,2,Attendance
+STU0821,49.28,High,1,2,Study Habits
+STU0826,65.12,High,1,2,Internal Assessment
+STU0849,46.78,High,1,2,Internal Assessment
+STU0851,69.98,High,1,2,Study Habits
+STU0861,61.43,High,1,2,Attendance
+STU0868,67.07,High,1,2,Study Habits
+STU0884,54.66,High,1,2,Study Habits
+STU0938,48.03,High,1,2,Internal Assessment
+STU0944,44.08,High,1,2,Internal Assessment
+STU0952,57.29,High,1,2,Attendance
+STU0986,74.12,High,1,2,Internal Assessment
+STU0991,48.63,High,1,2,Internal Assessment
+STU0002,52.96,High,1,1,Study Habits
+STU0006,81.39,High,1,1,Study Habits
+STU0009,53.42,High,1,1,Internal Assessment
+STU0010,49.17,High,1,1,Study Habits
+STU0012,63.26,High,1,1,Study Habits
+STU0017,62.77,High,1,1,Internal Assessment
+STU0031,49.17,High,1,1,Study Habits
+STU0032,60.91,High,1,1,Study Habits
+STU0034,75.55,High,1,1,Attendance
+STU0040,65.41,High,1,1,Internal Assessment
+STU0052,60.39,High,1,1,Study Habits
+STU0060,76.44,High,1,1,Study Habits
+STU0071,55.14,High,1,1,Study Habits
+STU0080,64.38,High,1,1,Study Habits
+STU0086,57.89,High,1,1,Attendance
+STU0096,58.26,High,1,1,Study Habits
+STU0099,67.39,High,1,1,Internal Assessment
+STU0104,68.36,High,1,1,Attendance
+STU0106,52.31,High,1,1,Study Habits
+STU0110,64.61,High,1,1,Study Habits
+STU0115,59.84,High,1,1,Study Habits
+STU0116,47.12,High,1,1,Study Habits
+STU0120,80.47,High,1,1,Study Habits
+STU0124,59.98,High,1,1,Attendance
+STU0132,57.2,High,1,1,Attendance
+STU0138,67.15,High,1,1,Study Habits
+STU0140,60.69,High,1,1,Study Habits
+STU0155,82.11,High,1,1,Study Habits
+STU0162,67.0,High,1,1,Internal Assessment
+STU0166,73.26,High,1,1,Internal Assessment
+STU0171,64.5,High,1,1,Attendance
+STU0176,66.56,High,1,1,Study Habits
+STU0184,61.48,High,1,1,Study Habits
+STU0194,64.64,High,1,1,Study Habits
+STU0206,63.95,High,1,1,Study Habits
+STU0207,58.25,High,1,1,Study Habits
+STU0209,54.42,High,1,1,Attendance
+STU0215,64.34,High,1,1,Study Habits
+STU0216,81.76,High,1,1,Study Habits
+STU0217,61.26,High,1,1,Study Habits
+STU0218,69.3,High,1,1,Study Habits
+STU0224,69.99,High,1,1,Study Habits
+STU0230,70.63,High,1,1,Study Habits
+STU0235,67.23,High,1,1,Internal Assessment
+STU0239,75.0,High,1,1,Study Habits
+STU0240,67.62,High,1,1,Study Habits
+STU0242,62.6,High,1,1,Study Habits
+STU0245,65.88,High,1,1,Study Habits
+STU0252,72.14,High,1,1,Study Habits
+STU0258,62.56,High,1,1,Attendance
+STU0259,60.61,High,1,1,Study Habits
+STU0260,57.01,High,1,1,Attendance
+STU0275,57.91,High,1,1,Internal Assessment
+STU0284,65.07,High,1,1,Attendance
+STU0288,64.69,High,1,1,Study Habits
+STU0290,59.62,High,1,1,Study Habits
+STU0304,56.29,High,1,1,Study Habits
+STU0308,62.8,High,1,1,Study Habits
+STU0315,62.45,High,1,1,Study Habits
+STU0319,69.41,High,1,1,Study Habits
+STU0329,60.45,High,1,1,Study Habits
+STU0344,57.12,High,1,1,Internal Assessment
+STU0346,61.08,High,1,1,Attendance
+STU0347,61.49,High,1,1,Attendance
+STU0349,69.96,High,1,1,Attendance
+STU0350,69.59,High,1,1,Attendance
+STU0351,61.86,High,1,1,Study Habits
+STU0358,64.54,High,1,1,Attendance
+STU0360,69.9,High,1,1,Study Habits
+STU0368,52.19,High,1,1,Study Habits
+STU0369,63.55,High,1,1,Attendance
+STU0374,58.1,High,1,1,Study Habits
+STU0380,41.2,High,1,1,Attendance
+STU0384,69.9,High,1,1,Study Habits
+STU0399,61.23,High,1,1,Study Habits
+STU0400,53.49,High,1,1,Attendance
+STU0401,61.64,High,1,1,Attendance
+STU0404,56.33,High,1,1,Study Habits
+STU0413,55.53,High,1,1,Study Habits
+STU0421,68.0,High,1,1,Study Habits
+STU0427,52.18,High,1,1,Internal Assessment
+STU0436,70.25,High,1,1,Study Habits
+STU0440,60.79,High,1,1,Study Habits
+STU0448,61.11,High,1,1,Attendance
+STU0455,51.17,High,1,1,Internal Assessment
+STU0457,69.28,High,1,1,Study Habits
+STU0500,47.76,High,1,1,Study Habits
+STU0502,75.43,High,1,1,Study Habits
+STU0508,47.74,High,1,1,Study Habits
+STU0511,55.98,High,1,1,Study Habits
+STU0512,54.98,High,1,1,Attendance
+STU0515,61.46,High,1,1,Internal Assessment
+STU0517,66.16,High,1,1,Study Habits
+STU0522,63.3,High,1,1,Study Habits
+STU0527,67.92,High,1,1,Study Habits
+STU0532,67.97,High,1,1,Study Habits
+STU0548,46.58,High,1,1,Study Habits
+STU0553,52.76,High,1,1,Study Habits
+STU0557,64.7,High,1,1,Internal Assessment
+STU0559,65.39,High,1,1,Attendance
+STU0566,55.7,High,1,1,Study Habits
+STU0577,60.03,High,1,1,Study Habits
+STU0578,64.52,High,1,1,Study Habits
+STU0583,79.97,High,1,1,Attendance
+STU0600,67.01,High,1,1,Study Habits
+STU0601,49.63,High,1,1,Study Habits
+STU0606,64.99,High,1,1,Study Habits
+STU0607,59.86,High,1,1,Study Habits
+STU0620,61.29,High,1,1,Study Habits
+STU0629,71.52,High,1,1,Study Habits
+STU0639,56.73,High,1,1,Study Habits
+STU0640,59.97,High,1,1,Study Habits
+STU0643,47.76,High,1,1,Study Habits
+STU0648,75.82,High,1,1,Study Habits
+STU0650,67.4,High,1,1,Study Habits
+STU0652,78.11,High,1,1,Attendance
+STU0672,52.59,High,1,1,Internal Assessment
+STU0678,56.21,High,1,1,Attendance
+STU0684,78.97,High,1,1,Attendance
+STU0686,61.82,High,1,1,Study Habits
+STU0687,71.23,High,1,1,Attendance
+STU0707,63.33,High,1,1,Study Habits
+STU0713,75.94,High,1,1,Attendance
+STU0745,64.9,High,1,1,Study Habits
+STU0746,62.62,High,1,1,Study Habits
+STU0749,50.77,High,1,1,Study Habits
+STU0750,64.51,High,1,1,Attendance
+STU0752,62.03,High,1,1,Study Habits
+STU0766,64.82,High,1,1,Study Habits
+STU0782,47.54,High,1,1,Attendance
+STU0790,67.61,High,1,1,Study Habits
+STU0792,57.55,High,1,1,Attendance
+STU0793,53.38,High,1,1,Study Habits
+STU0798,84.98,High,1,1,Attendance
+STU0803,55.68,High,1,1,Internal Assessment
+STU0807,59.89,High,1,1,Study Habits
+STU0808,52.5,High,1,1,Internal Assessment
+STU0810,63.28,High,1,1,Internal Assessment
+STU0812,58.78,High,1,1,Internal Assessment
+STU0813,65.92,High,1,1,Study Habits
+STU0814,59.97,High,1,1,Attendance
+STU0820,50.63,High,1,1,Internal Assessment
+STU0824,69.32,High,1,1,Study Habits
+STU0825,62.62,High,1,1,Study Habits
+STU0835,72.29,High,1,1,Study Habits
+STU0838,68.32,High,1,1,Study Habits
+STU0841,57.61,High,1,1,Study Habits
+STU0842,59.53,High,1,1,Study Habits
+STU0843,60.47,High,1,1,Study Habits
+STU0853,63.66,High,1,1,Study Habits
+STU0860,66.67,High,1,1,Internal Assessment
+STU0870,56.93,High,1,1,Study Habits
+STU0889,52.27,High,1,1,Attendance
+STU0891,51.54,High,1,1,Study Habits
+STU0892,73.82,High,1,1,Study Habits
+STU0893,64.24,High,1,1,Attendance
+STU0895,63.4,High,1,1,Study Habits
+STU0901,66.83,High,1,1,Study Habits
+STU0903,79.06,High,1,1,Study Habits
+STU0907,70.76,High,1,1,Attendance
+STU0912,55.73,High,1,1,Attendance
+STU0915,53.02,High,1,1,Study Habits
+STU0933,68.01,High,1,1,Study Habits
+STU0936,48.71,High,1,1,Internal Assessment
+STU0940,65.75,High,1,1,Study Habits
+STU0949,44.38,High,1,1,Attendance
+STU0958,59.93,High,1,1,Attendance
+STU0963,63.28,High,1,1,Study Habits
+STU0964,52.57,High,1,1,Internal Assessment
+STU0968,55.43,High,1,1,Study Habits
+STU0974,72.03,High,1,1,Attendance
+STU0987,65.67,High,1,1,Internal Assessment
+STU0993,65.83,High,1,1,Internal Assessment
+STU0004,62.74,High,1,0,Study Habits
+STU0015,93.93,High,1,0,Study Habits
+STU0026,71.49,High,1,0,Study Habits
+STU0027,75.58,High,1,0,Attendance
+STU0050,62.25,High,1,0,Study Habits
+STU0064,80.49,High,1,0,Attendance
+STU0068,62.98,High,1,0,Study Habits
+STU0075,77.52,High,1,0,Study Habits
+STU0077,59.85,High,1,0,Study Habits
+STU0081,63.56,High,1,0,Study Habits
+STU0083,74.08,High,1,0,Study Habits
+STU0087,70.18,High,1,0,Study Habits
+STU0091,77.71,High,1,0,Study Habits
+STU0094,83.59,High,1,0,Study Habits
+STU0095,79.23,High,1,0,Attendance
+STU0098,79.52,High,1,0,Study Habits
+STU0113,64.1,High,1,0,Attendance
+STU0122,89.68,High,1,0,Study Habits
+STU0126,70.55,High,1,0,Study Habits
+STU0130,68.85,High,1,0,Study Habits
+STU0134,68.25,High,1,0,Study Habits
+STU0141,62.37,High,1,0,Study Habits
+STU0143,68.15,High,1,0,Study Habits
+STU0154,69.76,High,1,0,Study Habits
+STU0157,69.5,High,1,0,Study Habits
+STU0172,77.77,High,1,0,Study Habits
+STU0174,72.17,High,1,0,Study Habits
+STU0181,61.92,High,1,0,Study Habits
+STU0183,88.02,High,1,0,Study Habits
+STU0185,81.91,High,1,0,Attendance
+STU0188,56.63,High,1,0,Study Habits
+STU0212,72.07,High,1,0,Attendance
+STU0214,65.21,High,1,0,Attendance
+STU0221,68.9,High,1,0,Attendance
+STU0227,58.72,High,1,0,Study Habits
+STU0234,64.33,High,1,0,Study Habits
+STU0238,77.67,High,1,0,Study Habits
+STU0241,70.61,High,1,0,Study Habits
+STU0244,63.04,High,1,0,Study Habits
+STU0249,63.95,High,1,0,Study Habits
+STU0255,49.13,High,1,0,Study Habits
+STU0274,76.52,High,1,0,Attendance
+STU0280,56.51,High,1,0,Study Habits
+STU0282,67.62,High,1,0,Study Habits
+STU0285,54.62,High,1,0,Internal Assessment
+STU0286,64.52,High,1,0,Study Habits
+STU0292,81.47,High,1,0,Study Habits
+STU0295,64.35,High,1,0,Study Habits
+STU0298,51.62,High,1,0,Attendance
+STU0300,66.4,High,1,0,Attendance
+STU0316,44.81,High,1,0,Study Habits
+STU0323,90.11,High,1,0,Study Habits
+STU0325,79.3,High,1,0,Attendance
+STU0328,80.81,High,1,0,Attendance
+STU0339,63.77,High,1,0,Study Habits
+STU0341,70.74,High,1,0,Study Habits
+STU0342,82.46,High,1,0,Study Habits
+STU0343,65.13,High,1,0,Study Habits
+STU0345,70.08,High,1,0,Attendance
+STU0371,65.53,High,1,0,Attendance
+STU0397,66.63,High,1,0,Study Habits
+STU0402,66.73,High,1,0,Study Habits
+STU0418,52.68,High,1,0,Study Habits
+STU0424,66.42,High,1,0,Study Habits
+STU0425,73.37,High,1,0,Study Habits
+STU0431,70.76,High,1,0,Attendance
+STU0432,75.75,High,1,0,Study Habits
+STU0433,68.74,High,1,0,Study Habits
+STU0434,64.88,High,1,0,Attendance
+STU0435,62.27,High,1,0,Study Habits
+STU0441,76.06,High,1,0,Study Habits
+STU0444,58.78,High,1,0,Attendance
+STU0446,57.28,High,1,0,Study Habits
+STU0464,79.67,High,1,0,Attendance
+STU0469,83.17,High,1,0,Attendance
+STU0471,62.49,High,1,0,Internal Assessment
+STU0491,62.85,High,1,0,Study Habits
+STU0492,53.67,High,1,0,Attendance
+STU0493,81.47,High,1,0,Study Habits
+STU0494,63.1,High,1,0,Study Habits
+STU0495,63.07,High,1,0,Study Habits
+STU0497,72.13,High,1,0,Study Habits
+STU0499,75.24,High,1,0,Study Habits
+STU0501,68.95,High,1,0,Attendance
+STU0503,62.1,High,1,0,Study Habits
+STU0506,68.14,High,1,0,Attendance
+STU0516,74.3,High,1,0,Study Habits
+STU0518,53.0,High,1,0,Study Habits
+STU0529,71.75,High,1,0,Study Habits
+STU0555,62.8,High,1,0,Attendance
+STU0560,56.26,High,1,0,Study Habits
+STU0568,69.52,High,1,0,Study Habits
+STU0569,63.98,High,1,0,Internal Assessment
+STU0571,57.5,High,1,0,Study Habits
+STU0582,64.58,High,1,0,Study Habits
+STU0589,59.49,High,1,0,Study Habits
+STU0598,60.27,High,1,0,Study Habits
+STU0603,55.0,High,1,0,Study Habits
+STU0604,58.28,High,1,0,Study Habits
+STU0611,66.63,High,1,0,Attendance
+STU0613,71.23,High,1,0,Study Habits
+STU0615,60.62,High,1,0,Study Habits
+STU0632,83.81,High,1,0,Study Habits
+STU0633,71.24,High,1,0,Study Habits
+STU0636,73.34,High,1,0,Study Habits
+STU0659,59.44,High,1,0,Study Habits
+STU0660,73.62,High,1,0,Attendance
+STU0661,64.07,High,1,0,Study Habits
+STU0673,68.93,High,1,0,Study Habits
+STU0690,64.59,High,1,0,Study Habits
+STU0701,57.39,High,1,0,Study Habits
+STU0714,85.79,High,1,0,Study Habits
+STU0716,75.54,High,1,0,Study Habits
+STU0719,53.45,High,1,0,Study Habits
+STU0724,66.53,High,1,0,Study Habits
+STU0728,74.36,High,1,0,Study Habits
+STU0736,65.5,High,1,0,Study Habits
+STU0737,60.27,High,1,0,Attendance
+STU0739,67.36,High,1,0,Study Habits
+STU0751,73.99,High,1,0,Study Habits
+STU0754,59.79,High,1,0,Study Habits
+STU0755,67.14,High,1,0,Attendance
+STU0757,61.58,High,1,0,Study Habits
+STU0762,61.25,High,1,0,Study Habits
+STU0769,61.75,High,1,0,Study Habits
+STU0770,66.19,High,1,0,Attendance
+STU0787,61.45,High,1,0,Study Habits
+STU0794,80.58,High,1,0,Study Habits
+STU0818,66.0,High,1,0,Attendance
+STU0832,65.07,High,1,0,Study Habits
+STU0836,74.17,High,1,0,Study Habits
+STU0844,84.76,High,1,0,Attendance
+STU0850,58.29,High,1,0,Study Habits
+STU0852,80.03,High,1,0,Attendance
+STU0875,67.11,High,1,0,Study Habits
+STU0878,78.62,High,1,0,Study Habits
+STU0879,61.11,High,1,0,Study Habits
+STU0883,81.11,High,1,0,Study Habits
+STU0886,68.15,High,1,0,Attendance
+STU0894,64.71,High,1,0,Attendance
+STU0897,80.72,High,1,0,Study Habits
+STU0900,61.82,High,1,0,Study Habits
+STU0904,72.57,High,1,0,Study Habits
+STU0916,76.25,High,1,0,Study Habits
+STU0921,62.29,High,1,0,Study Habits
+STU0928,63.6,High,1,0,Study Habits
+STU0935,59.61,High,1,0,Study Habits
+STU0951,71.18,High,1,0,Internal Assessment
+STU0956,87.36,High,1,0,Attendance
+STU0969,64.59,High,1,0,Study Habits
+STU0971,63.09,High,1,0,Study Habits
+STU0976,46.36,High,1,0,Study Habits
+STU0980,69.81,High,1,0,Study Habits
+STU0983,73.24,High,1,0,Study Habits
+STU0988,72.24,High,1,0,Study Habits
+STU0989,62.38,High,1,0,Study Habits
+STU0990,64.65,High,1,0,Study Habits
+STU0992,72.25,High,1,0,Study Habits
+STU0082,51.73,Medium,0,3,"Assignments, Class Participation, Learning Consistency"
+STU0321,54.26,Medium,0,3,"Assignments, Class Participation, Learning Consistency"
+STU0408,56.39,Medium,0,3,"Assignments, Learning Consistency, Academic Foundation"
+STU0451,61.88,Medium,0,3,"Assignments, Class Participation, Learning Consistency"
+STU0626,56.6,Medium,0,3,"Assignments, Class Participation, Learning Consistency"
+STU0955,49.83,Medium,0,3,"Assignments, Class Participation, Learning Consistency"
+STU0001,62.59,Medium,0,2,"Assignments, Learning Consistency"
+STU0021,66.36,Medium,0,2,"Assignments, Class Participation"
+STU0022,56.96,Medium,0,2,"Class Participation, Learning Consistency"
+STU0023,72.96,Medium,0,2,"Assignments, Class Participation"
+STU0058,80.52,Medium,0,2,"Class Participation, Learning Consistency"
+STU0102,70.55,Medium,0,2,"Assignments, Class Participation"
+STU0118,63.88,Medium,0,2,"Assignments, Learning Consistency"
+STU0223,73.06,Medium,0,2,"Class Participation, Learning Consistency"
+STU0250,77.77,Medium,0,2,"Assignments, Learning Consistency"
+STU0251,66.87,Medium,0,2,"Assignments, Learning Consistency"
+STU0256,67.38,Medium,0,2,"Assignments, Class Participation"
+STU0266,67.66,Medium,0,2,"Class Participation, Learning Consistency"
+STU0267,52.33,Medium,0,2,"Assignments, Class Participation"
+STU0289,55.34,Medium,0,2,"Assignments, Learning Consistency"
+STU0305,86.58,Medium,0,2,"Assignments, Class Participation"
+STU0359,66.15,Medium,0,2,"Assignments, Learning Consistency"
+STU0386,80.72,Medium,0,2,"Assignments, Learning Consistency"
+STU0414,64.31,Medium,0,2,"Assignments, Learning Consistency"
+STU0426,71.62,Medium,0,2,"Assignments, Class Participation"
+STU0450,64.33,Medium,0,2,"Assignments, Learning Consistency"
+STU0452,69.76,Medium,0,2,"Assignments, Learning Consistency"
+STU0468,56.87,Medium,0,2,"Assignments, Learning Consistency"
+STU0472,72.54,Medium,0,2,"Assignments, Learning Consistency"
+STU0484,56.74,Medium,0,2,"Class Participation, Learning Consistency"
+STU0563,52.43,Medium,0,2,"Assignments, Class Participation"
+STU0573,54.56,Medium,0,2,"Class Participation, Learning Consistency"
+STU0635,62.56,Medium,0,2,"Assignments, Learning Consistency"
+STU0651,71.97,Medium,0,2,"Assignments, Learning Consistency"
+STU0670,53.32,Medium,0,2,"Assignments, Class Participation"
+STU0676,60.86,Medium,0,2,"Assignments, Learning Consistency"
+STU0679,54.55,Medium,0,2,"Assignments, Learning Consistency"
+STU0721,71.55,Medium,0,2,"Assignments, Class Participation"
+STU0730,67.7,Medium,0,2,"Assignments, Class Participation"
+STU0744,67.19,Medium,0,2,"Assignments, Class Participation"
+STU0760,67.45,Medium,0,2,"Assignments, Learning Consistency"
+STU0765,56.16,Medium,0,2,"Class Participation, Learning Consistency"
+STU0774,76.87,Medium,0,2,"Assignments, Class Participation"
+STU0779,68.69,Medium,0,2,"Assignments, Learning Consistency"
+STU0805,70.29,Medium,0,2,"Assignments, Learning Consistency"
+STU0809,67.29,Medium,0,2,"Assignments, Learning Consistency"
+STU0840,68.07,Medium,0,2,"Assignments, Learning Consistency"
+STU0855,56.44,Medium,0,2,"Assignments, Learning Consistency"
+STU0859,68.24,Medium,0,2,"Class Participation, Learning Consistency"
+STU0867,70.63,Medium,0,2,"Class Participation, Learning Consistency"
+STU0885,57.46,Medium,0,2,"Assignments, Learning Consistency"
+STU0887,65.2,Medium,0,2,"Assignments, Learning Consistency"
+STU0906,82.89,Medium,0,2,"Assignments, Learning Consistency"
+STU0909,64.22,Medium,0,2,"Assignments, Class Participation"
+STU0914,50.88,Medium,0,2,"Assignments, Learning Consistency"
+STU0917,50.94,Medium,0,2,"Class Participation, Learning Consistency"
+STU0920,55.99,Medium,0,2,"Assignments, Academic Foundation"
+STU0922,50.61,Medium,0,2,"Class Participation, Learning Consistency"
+STU0924,59.61,Medium,0,2,"Assignments, Learning Consistency"
+STU0930,60.19,Medium,0,2,"Assignments, Learning Consistency"
+STU0943,60.89,Medium,0,2,"Assignments, Class Participation"
+STU0948,57.02,Medium,0,2,"Assignments, Learning Consistency"
+STU0961,54.4,Medium,0,2,"Assignments, Learning Consistency"
+STU0967,65.22,Medium,0,2,"Assignments, Learning Consistency"
+STU0973,73.73,Medium,0,2,"Assignments, Learning Consistency"
+STU0003,63.76,Medium,0,1,Assignments
+STU0007,67.35,Medium,0,1,Assignments
+STU0011,87.41,Medium,0,1,Assignments
+STU0014,62.58,Medium,0,1,Learning Consistency
+STU0016,63.66,Medium,0,1,Class Participation
+STU0019,76.1,Medium,0,1,Assignments
+STU0020,70.03,Medium,0,1,Assignments
+STU0028,70.98,Medium,0,1,Assignments
+STU0029,69.99,Medium,0,1,Assignments
+STU0035,82.72,Medium,0,1,Assignments
+STU0038,87.49,Medium,0,1,Assignments
+STU0041,71.94,Medium,0,1,Class Participation
+STU0042,73.37,Medium,0,1,Assignments
+STU0043,65.22,Medium,0,1,Assignments
+STU0048,63.22,Medium,0,1,Learning Consistency
+STU0051,52.26,Medium,0,1,Assignments
+STU0059,75.42,Medium,0,1,Learning Consistency
+STU0067,76.13,Medium,0,1,Assignments
+STU0069,76.99,Medium,0,1,Assignments
+STU0072,65.55,Medium,0,1,Class Participation
+STU0076,79.84,Medium,0,1,Class Participation
+STU0078,69.43,Medium,0,1,Assignments
+STU0085,88.41,Medium,0,1,Assignments
+STU0088,66.37,Medium,0,1,Learning Consistency
+STU0089,73.94,Medium,0,1,Assignments
+STU0114,60.39,Medium,0,1,Assignments
+STU0117,83.18,Medium,0,1,Learning Consistency
+STU0129,71.59,Medium,0,1,Assignments
+STU0136,68.32,Medium,0,1,Learning Consistency
+STU0139,65.61,Medium,0,1,Assignments
+STU0144,71.91,Medium,0,1,Assignments
+STU0149,60.7,Medium,0,1,Learning Consistency
+STU0150,71.86,Medium,0,1,Learning Consistency
+STU0151,43.82,Medium,0,1,Learning Consistency
+STU0152,63.1,Medium,0,1,Learning Consistency
+STU0158,83.3,Medium,0,1,Learning Consistency
+STU0163,82.86,Medium,0,1,Assignments
+STU0164,62.81,Medium,0,1,Assignments
+STU0169,70.61,Medium,0,1,Assignments
+STU0175,62.24,Medium,0,1,Assignments
+STU0179,67.59,Medium,0,1,Assignments
+STU0182,60.88,Medium,0,1,Assignments
+STU0187,73.24,Medium,0,1,Learning Consistency
+STU0190,65.43,Medium,0,1,Assignments
+STU0193,68.09,Medium,0,1,Assignments
+STU0199,77.84,Medium,0,1,Assignments
+STU0202,64.9,Medium,0,1,Class Participation
+STU0203,57.42,Medium,0,1,Class Participation
+STU0205,60.8,Medium,0,1,Assignments
+STU0208,78.63,Medium,0,1,Assignments
+STU0210,55.34,Medium,0,1,Assignments
+STU0226,71.23,Medium,0,1,Assignments
+STU0232,72.48,Medium,0,1,Assignments
+STU0233,77.04,Medium,0,1,Assignments
+STU0246,73.7,Medium,0,1,Learning Consistency
+STU0253,71.79,Medium,0,1,Assignments
+STU0261,92.04,Medium,0,1,Assignments
+STU0271,68.57,Medium,0,1,Assignments
+STU0272,80.18,Medium,0,1,Learning Consistency
+STU0277,65.02,Medium,0,1,Class Participation
+STU0278,72.18,Medium,0,1,Assignments
+STU0279,62.29,Medium,0,1,Assignments
+STU0281,66.66,Medium,0,1,Class Participation
+STU0283,72.88,Medium,0,1,Assignments
+STU0294,74.34,Medium,0,1,Assignments
+STU0296,68.44,Medium,0,1,Class Participation
+STU0301,86.34,Medium,0,1,Assignments
+STU0302,83.55,Medium,0,1,Assignments
+STU0307,81.95,Medium,0,1,Class Participation
+STU0309,55.85,Medium,0,1,Assignments
+STU0313,76.07,Medium,0,1,Assignments
+STU0332,74.17,Medium,0,1,Class Participation
+STU0337,57.99,Medium,0,1,Assignments
+STU0340,87.66,Medium,0,1,Assignments
+STU0348,73.6,Medium,0,1,Assignments
+STU0353,75.27,Medium,0,1,Assignments
+STU0355,73.24,Medium,0,1,Assignments
+STU0362,67.45,Medium,0,1,Assignments
+STU0364,55.42,Medium,0,1,Assignments
+STU0366,63.75,Medium,0,1,Assignments
+STU0375,70.16,Medium,0,1,Assignments
+STU0377,78.6,Medium,0,1,Assignments
+STU0378,73.6,Medium,0,1,Assignments
+STU0382,86.78,Medium,0,1,Learning Consistency
+STU0392,67.29,Medium,0,1,Assignments
+STU0398,66.49,Medium,0,1,Assignments
+STU0405,69.69,Medium,0,1,Assignments
+STU0406,65.07,Medium,0,1,Assignments
+STU0407,68.35,Medium,0,1,Assignments
+STU0409,64.14,Medium,0,1,Learning Consistency
+STU0411,81.15,Medium,0,1,Class Participation
+STU0412,59.91,Medium,0,1,Assignments
+STU0420,48.63,Medium,0,1,Assignments
+STU0439,69.08,Medium,0,1,Assignments
+STU0445,64.19,Medium,0,1,Assignments
+STU0456,87.1,Medium,0,1,Learning Consistency
+STU0465,77.9,Medium,0,1,Assignments
+STU0474,57.53,Medium,0,1,Assignments
+STU0476,90.13,Medium,0,1,Learning Consistency
+STU0478,81.98,Medium,0,1,Class Participation
+STU0480,69.18,Medium,0,1,Assignments
+STU0488,76.96,Medium,0,1,Learning Consistency
+STU0489,70.21,Medium,0,1,Learning Consistency
+STU0510,79.13,Medium,0,1,Assignments
+STU0535,77.25,Medium,0,1,Learning Consistency
+STU0536,72.87,Medium,0,1,Class Participation
+STU0537,62.89,Medium,0,1,Assignments
+STU0541,63.76,Medium,0,1,Assignments
+STU0546,60.82,Medium,0,1,Assignments
+STU0547,61.24,Medium,0,1,Assignments
+STU0552,60.03,Medium,0,1,Assignments
+STU0562,59.98,Medium,0,1,Assignments
+STU0567,63.95,Medium,0,1,Class Participation
+STU0572,82.88,Medium,0,1,Learning Consistency
+STU0576,69.06,Medium,0,1,Assignments
+STU0591,59.8,Medium,0,1,Assignments
+STU0595,81.13,Medium,0,1,Assignments
+STU0596,69.53,Medium,0,1,Assignments
+STU0597,66.37,Medium,0,1,Class Participation
+STU0599,64.09,Medium,0,1,Class Participation
+STU0602,62.18,Medium,0,1,Learning Consistency
+STU0605,65.33,Medium,0,1,Assignments
+STU0609,56.03,Medium,0,1,Assignments
+STU0617,54.62,Medium,0,1,Assignments
+STU0618,53.49,Medium,0,1,Class Participation
+STU0621,71.38,Medium,0,1,Assignments
+STU0625,73.34,Medium,0,1,Assignments
+STU0627,72.52,Medium,0,1,Assignments
+STU0631,54.69,Medium,0,1,Assignments
+STU0638,54.95,Medium,0,1,Assignments
+STU0644,59.59,Medium,0,1,Academic Foundation
+STU0656,57.42,Medium,0,1,Assignments
+STU0657,67.79,Medium,0,1,Assignments
+STU0663,83.89,Medium,0,1,Assignments
+STU0667,72.11,Medium,0,1,Assignments
+STU0668,74.39,Medium,0,1,Class Participation
+STU0671,67.82,Medium,0,1,Assignments
+STU0677,66.97,Medium,0,1,Assignments
+STU0680,76.5,Medium,0,1,Learning Consistency
+STU0692,78.17,Medium,0,1,Assignments
+STU0697,69.49,Medium,0,1,Assignments
+STU0699,70.74,Medium,0,1,Assignments
+STU0706,77.89,Medium,0,1,Assignments
+STU0708,77.49,Medium,0,1,Assignments
+STU0711,70.5,Medium,0,1,Assignments
+STU0720,71.9,Medium,0,1,Assignments
+STU0725,79.07,Medium,0,1,Class Participation
+STU0735,75.21,Medium,0,1,Learning Consistency
+STU0753,71.6,Medium,0,1,Class Participation
+STU0756,56.7,Medium,0,1,Learning Consistency
+STU0761,68.14,Medium,0,1,Class Participation
+STU0763,53.82,Medium,0,1,Assignments
+STU0764,65.23,Medium,0,1,Assignments
+STU0768,74.44,Medium,0,1,Learning Consistency
+STU0772,69.06,Medium,0,1,Learning Consistency
+STU0773,57.78,Medium,0,1,Assignments
+STU0775,63.1,Medium,0,1,Assignments
+STU0776,61.45,Medium,0,1,Assignments
+STU0777,68.73,Medium,0,1,Learning Consistency
+STU0784,87.35,Medium,0,1,Assignments
+STU0785,65.14,Medium,0,1,Assignments
+STU0786,61.9,Medium,0,1,Assignments
+STU0788,54.51,Medium,0,1,Learning Consistency
+STU0791,68.13,Medium,0,1,Assignments
+STU0797,66.78,Medium,0,1,Assignments
+STU0799,69.57,Medium,0,1,Learning Consistency
+STU0800,80.67,Medium,0,1,Assignments
+STU0801,67.22,Medium,0,1,Learning Consistency
+STU0802,70.46,Medium,0,1,Learning Consistency
+STU0804,74.11,Medium,0,1,Assignments
+STU0811,76.52,Medium,0,1,Assignments
+STU0815,86.06,Medium,0,1,Assignments
+STU0819,71.36,Medium,0,1,Assignments
+STU0822,67.84,Medium,0,1,Class Participation
+STU0823,62.17,Medium,0,1,Learning Consistency
+STU0830,65.54,Medium,0,1,Class Participation
+STU0831,71.54,Medium,0,1,Assignments
+STU0834,85.69,Medium,0,1,Class Participation
+STU0837,82.29,Medium,0,1,Assignments
+STU0845,58.17,Medium,0,1,Assignments
+STU0854,74.32,Medium,0,1,Learning Consistency
+STU0857,75.05,Medium,0,1,Class Participation
+STU0865,72.54,Medium,0,1,Assignments
+STU0869,76.8,Medium,0,1,Assignments
+STU0872,69.22,Medium,0,1,Assignments
+STU0873,66.33,Medium,0,1,Assignments
+STU0876,72.93,Medium,0,1,Assignments
+STU0881,63.1,Medium,0,1,Assignments
+STU0888,86.79,Medium,0,1,Assignments
+STU0896,71.37,Medium,0,1,Assignments
+STU0902,79.82,Medium,0,1,Assignments
+STU0910,49.6,Medium,0,1,Assignments
+STU0918,41.67,Medium,0,1,Assignments
+STU0923,70.75,Medium,0,1,Assignments
+STU0926,83.52,Medium,0,1,Assignments
+STU0927,80.56,Medium,0,1,Assignments
+STU0929,61.69,Medium,0,1,Learning Consistency
+STU0945,66.44,Medium,0,1,Class Participation
+STU0947,65.32,Medium,0,1,Class Participation
+STU0953,77.22,Medium,0,1,Learning Consistency
+STU0954,60.56,Medium,0,1,Assignments
+STU0957,64.32,Medium,0,1,Class Participation
+STU0959,66.61,Medium,0,1,Class Participation
+STU0960,69.72,Medium,0,1,Assignments
+STU0962,71.89,Medium,0,1,Assignments
+STU0966,64.75,Medium,0,1,Assignments
+STU0972,68.09,Medium,0,1,Assignments
+STU0975,80.88,Medium,0,1,Learning Consistency
+STU0985,63.05,Medium,0,1,Assignments
+STU0994,60.72,Medium,0,1,Assignments
+STU0997,75.17,Medium,0,1,Learning Consistency
+STU0999,68.95,Medium,0,1,Assignments
+STU1000,68.19,Medium,0,1,Assignments
+STU0013,83.51,Low,0,0,Continue regular academic monitoring
+STU0018,71.32,Low,0,0,Continue regular academic monitoring
+STU0025,63.58,Low,0,0,Continue regular academic monitoring
+STU0033,74.63,Low,0,0,Continue regular academic monitoring
+STU0047,84.29,Low,0,0,Continue regular academic monitoring
+STU0055,75.7,Low,0,0,Continue regular academic monitoring
+STU0056,77.81,Low,0,0,Continue regular academic monitoring
+STU0061,71.24,Low,0,0,Continue regular academic monitoring
+STU0073,60.64,Low,0,0,Continue regular academic monitoring
+STU0079,87.01,Low,0,0,Continue regular academic monitoring
+STU0093,74.4,Low,0,0,Continue regular academic monitoring
+STU0097,78.77,Low,0,0,Continue regular academic monitoring
+STU0100,74.33,Low,0,0,Continue regular academic monitoring
+STU0101,68.61,Low,0,0,Continue regular academic monitoring
+STU0103,94.51,Low,0,0,Continue regular academic monitoring
+STU0105,93.95,Low,0,0,Continue regular academic monitoring
+STU0109,75.48,Low,0,0,Continue regular academic monitoring
+STU0111,74.0,Low,0,0,Continue regular academic monitoring
+STU0112,52.3,Low,0,0,Continue regular academic monitoring
+STU0121,90.98,Low,0,0,Continue regular academic monitoring
+STU0125,77.7,Low,0,0,Continue regular academic monitoring
+STU0133,78.66,Low,0,0,Continue regular academic monitoring
+STU0135,75.68,Low,0,0,Continue regular academic monitoring
+STU0142,94.22,Low,0,0,Continue regular academic monitoring
+STU0147,66.38,Low,0,0,Continue regular academic monitoring
+STU0148,69.54,Low,0,0,Continue regular academic monitoring
+STU0153,70.09,Low,0,0,Continue regular academic monitoring
+STU0159,76.92,Low,0,0,Continue regular academic monitoring
+STU0160,78.94,Low,0,0,Continue regular academic monitoring
+STU0161,74.93,Low,0,0,Continue regular academic monitoring
+STU0173,70.39,Low,0,0,Continue regular academic monitoring
+STU0186,65.95,Low,0,0,Continue regular academic monitoring
+STU0197,72.58,Low,0,0,Continue regular academic monitoring
+STU0200,73.27,Low,0,0,Continue regular academic monitoring
+STU0201,62.22,Low,0,0,Continue regular academic monitoring
+STU0204,73.39,Low,0,0,Continue regular academic monitoring
+STU0211,66.92,Low,0,0,Continue regular academic monitoring
+STU0213,81.07,Low,0,0,Continue regular academic monitoring
+STU0219,57.65,Low,0,0,Continue regular academic monitoring
+STU0220,72.15,Low,0,0,Continue regular academic monitoring
+STU0222,68.84,Low,0,0,Continue regular academic monitoring
+STU0225,60.79,Low,0,0,Continue regular academic monitoring
+STU0228,62.74,Low,0,0,Continue regular academic monitoring
+STU0237,81.73,Low,0,0,Continue regular academic monitoring
+STU0247,76.14,Low,0,0,Continue regular academic monitoring
+STU0248,72.11,Low,0,0,Continue regular academic monitoring
+STU0254,68.98,Low,0,0,Continue regular academic monitoring
+STU0257,55.83,Low,0,0,Continue regular academic monitoring
+STU0262,88.3,Low,0,0,Continue regular academic monitoring
+STU0264,61.53,Low,0,0,Continue regular academic monitoring
+STU0265,74.38,Low,0,0,Continue regular academic monitoring
+STU0269,72.96,Low,0,0,Continue regular academic monitoring
+STU0276,72.33,Low,0,0,Continue regular academic monitoring
+STU0291,72.49,Low,0,0,Continue regular academic monitoring
+STU0297,71.83,Low,0,0,Continue regular academic monitoring
+STU0299,84.63,Low,0,0,Continue regular academic monitoring
+STU0303,78.86,Low,0,0,Continue regular academic monitoring
+STU0310,66.83,Low,0,0,Continue regular academic monitoring
+STU0311,58.47,Low,0,0,Continue regular academic monitoring
+STU0312,65.2,Low,0,0,Continue regular academic monitoring
+STU0324,72.16,Low,0,0,Continue regular academic monitoring
+STU0336,76.5,Low,0,0,Continue regular academic monitoring
+STU0338,69.56,Low,0,0,Continue regular academic monitoring
+STU0352,61.93,Low,0,0,Continue regular academic monitoring
+STU0356,85.87,Low,0,0,Continue regular academic monitoring
+STU0365,61.93,Low,0,0,Continue regular academic monitoring
+STU0372,73.83,Low,0,0,Continue regular academic monitoring
+STU0373,80.5,Low,0,0,Continue regular academic monitoring
+STU0376,70.45,Low,0,0,Continue regular academic monitoring
+STU0381,77.55,Low,0,0,Continue regular academic monitoring
+STU0385,86.66,Low,0,0,Continue regular academic monitoring
+STU0387,85.46,Low,0,0,Continue regular academic monitoring
+STU0388,82.28,Low,0,0,Continue regular academic monitoring
+STU0390,65.84,Low,0,0,Continue regular academic monitoring
+STU0391,72.45,Low,0,0,Continue regular academic monitoring
+STU0395,74.66,Low,0,0,Continue regular academic monitoring
+STU0396,81.75,Low,0,0,Continue regular academic monitoring
+STU0403,74.47,Low,0,0,Continue regular academic monitoring
+STU0419,64.01,Low,0,0,Continue regular academic monitoring
+STU0422,70.3,Low,0,0,Continue regular academic monitoring
+STU0423,78.49,Low,0,0,Continue regular academic monitoring
+STU0438,73.45,Low,0,0,Continue regular academic monitoring
+STU0442,59.31,Low,0,0,Continue regular academic monitoring
+STU0449,78.77,Low,0,0,Continue regular academic monitoring
+STU0458,60.54,Low,0,0,Continue regular academic monitoring
+STU0463,80.31,Low,0,0,Continue regular academic monitoring
+STU0467,77.62,Low,0,0,Continue regular academic monitoring
+STU0477,67.04,Low,0,0,Continue regular academic monitoring
+STU0485,78.91,Low,0,0,Continue regular academic monitoring
+STU0496,88.8,Low,0,0,Continue regular academic monitoring
+STU0498,72.24,Low,0,0,Continue regular academic monitoring
+STU0504,65.93,Low,0,0,Continue regular academic monitoring
+STU0509,50.93,Low,0,0,Continue regular academic monitoring
+STU0514,74.47,Low,0,0,Continue regular academic monitoring
+STU0521,75.65,Low,0,0,Continue regular academic monitoring
+STU0523,65.1,Low,0,0,Continue regular academic monitoring
+STU0524,80.77,Low,0,0,Continue regular academic monitoring
+STU0528,69.81,Low,0,0,Continue regular academic monitoring
+STU0538,73.55,Low,0,0,Continue regular academic monitoring
+STU0540,82.26,Low,0,0,Continue regular academic monitoring
+STU0544,52.44,Low,0,0,Continue regular academic monitoring
+STU0550,70.8,Low,0,0,Continue regular academic monitoring
+STU0551,76.1,Low,0,0,Continue regular academic monitoring
+STU0554,75.22,Low,0,0,Continue regular academic monitoring
+STU0556,87.58,Low,0,0,Continue regular academic monitoring
+STU0565,54.54,Low,0,0,Continue regular academic monitoring
+STU0574,93.63,Low,0,0,Continue regular academic monitoring
+STU0575,72.65,Low,0,0,Continue regular academic monitoring
+STU0580,82.09,Low,0,0,Continue regular academic monitoring
+STU0586,78.43,Low,0,0,Continue regular academic monitoring
+STU0587,90.38,Low,0,0,Continue regular academic monitoring
+STU0590,71.23,Low,0,0,Continue regular academic monitoring
+STU0592,79.53,Low,0,0,Continue regular academic monitoring
+STU0612,73.32,Low,0,0,Continue regular academic monitoring
+STU0616,93.5,Low,0,0,Continue regular academic monitoring
+STU0622,81.44,Low,0,0,Continue regular academic monitoring
+STU0624,74.88,Low,0,0,Continue regular academic monitoring
+STU0628,69.45,Low,0,0,Continue regular academic monitoring
+STU0630,67.72,Low,0,0,Continue regular academic monitoring
+STU0634,69.98,Low,0,0,Continue regular academic monitoring
+STU0642,83.12,Low,0,0,Continue regular academic monitoring
+STU0645,61.6,Low,0,0,Continue regular academic monitoring
+STU0646,67.51,Low,0,0,Continue regular academic monitoring
+STU0647,80.53,Low,0,0,Continue regular academic monitoring
+STU0649,79.96,Low,0,0,Continue regular academic monitoring
+STU0653,75.29,Low,0,0,Continue regular academic monitoring
+STU0654,78.57,Low,0,0,Continue regular academic monitoring
+STU0658,73.51,Low,0,0,Continue regular academic monitoring
+STU0664,75.38,Low,0,0,Continue regular academic monitoring
+STU0665,73.63,Low,0,0,Continue regular academic monitoring
+STU0666,75.53,Low,0,0,Continue regular academic monitoring
+STU0669,69.43,Low,0,0,Continue regular academic monitoring
+STU0674,76.77,Low,0,0,Continue regular academic monitoring
+STU0682,69.65,Low,0,0,Continue regular academic monitoring
+STU0683,75.44,Low,0,0,Continue regular academic monitoring
+STU0685,70.6,Low,0,0,Continue regular academic monitoring
+STU0689,61.29,Low,0,0,Continue regular academic monitoring
+STU0691,66.1,Low,0,0,Continue regular academic monitoring
+STU0703,70.96,Low,0,0,Continue regular academic monitoring
+STU0715,72.69,Low,0,0,Continue regular academic monitoring
+STU0722,62.55,Low,0,0,Continue regular academic monitoring
+STU0723,80.3,Low,0,0,Continue regular academic monitoring
+STU0726,66.34,Low,0,0,Continue regular academic monitoring
+STU0727,75.44,Low,0,0,Continue regular academic monitoring
+STU0731,82.69,Low,0,0,Continue regular academic monitoring
+STU0734,68.67,Low,0,0,Continue regular academic monitoring
+STU0738,80.8,Low,0,0,Continue regular academic monitoring
+STU0740,79.17,Low,0,0,Continue regular academic monitoring
+STU0741,85.38,Low,0,0,Continue regular academic monitoring
+STU0742,53.96,Low,0,0,Continue regular academic monitoring
+STU0743,68.91,Low,0,0,Continue regular academic monitoring
+STU0747,65.84,Low,0,0,Continue regular academic monitoring
+STU0748,86.55,Low,0,0,Continue regular academic monitoring
+STU0759,70.29,Low,0,0,Continue regular academic monitoring
+STU0767,84.51,Low,0,0,Continue regular academic monitoring
+STU0771,74.6,Low,0,0,Continue regular academic monitoring
+STU0778,60.18,Low,0,0,Continue regular academic monitoring
+STU0781,78.09,Low,0,0,Continue regular academic monitoring
+STU0789,63.43,Low,0,0,Continue regular academic monitoring
+STU0795,70.49,Low,0,0,Continue regular academic monitoring
+STU0796,73.48,Low,0,0,Continue regular academic monitoring
+STU0816,80.86,Low,0,0,Continue regular academic monitoring
+STU0827,73.73,Low,0,0,Continue regular academic monitoring
+STU0833,86.23,Low,0,0,Continue regular academic monitoring
+STU0846,81.08,Low,0,0,Continue regular academic monitoring
+STU0848,63.09,Low,0,0,Continue regular academic monitoring
+STU0856,74.86,Low,0,0,Continue regular academic monitoring
+STU0862,71.8,Low,0,0,Continue regular academic monitoring
+STU0863,69.94,Low,0,0,Continue regular academic monitoring
+STU0871,68.23,Low,0,0,Continue regular academic monitoring
+STU0877,90.44,Low,0,0,Continue regular academic monitoring
+STU0880,71.67,Low,0,0,Continue regular academic monitoring
+STU0890,86.81,Low,0,0,Continue regular academic monitoring
+STU0899,88.78,Low,0,0,Continue regular academic monitoring
+STU0919,78.91,Low,0,0,Continue regular academic monitoring
+STU0925,73.17,Low,0,0,Continue regular academic monitoring
+STU0931,84.29,Low,0,0,Continue regular academic monitoring
+STU0937,85.25,Low,0,0,Continue regular academic monitoring
+STU0941,86.7,Low,0,0,Continue regular academic monitoring
+STU0942,89.28,Low,0,0,Continue regular academic monitoring
+STU0946,92.27,Low,0,0,Continue regular academic monitoring
+STU0950,70.26,Low,0,0,Continue regular academic monitoring
+STU0965,71.88,Low,0,0,Continue regular academic monitoring
+STU0970,74.65,Low,0,0,Continue regular academic monitoring
+STU0977,82.89,Low,0,0,Continue regular academic monitoring
+STU0981,83.67,Low,0,0,Continue regular academic monitoring
+STU0982,72.74,Low,0,0,Continue regular academic monitoring
+STU0984,61.12,Low,0,0,Continue regular academic monitoring
+STU0995,80.69,Low,0,0,Continue regular academic monitoring
+STU0998,78.78,Low,0,0,Continue regular academic monitoring
