@@ -124,3 +124,7 @@ B.Tech — Computer Science Engineering (Advanced AI)
 ---
 
 *Built as an educational Machine Learning and Data Science project.*
+
+## Project Status
+
+Development completed — December 2026.
