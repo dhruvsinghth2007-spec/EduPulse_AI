@@ -128,3 +128,18 @@ B.Tech — Computer Science Engineering (Advanced AI)
 ## Project Status
 
 Development completed — December 2026.
+
+---
+
+## Dashboard Preview
+
+EduPulse AI includes an interactive dashboard with five key sections.
+
+### 1. Executive Overview
+![Executive Overview](assets/executive_overview.png)
+
+### 2. Student Intelligence
+![Student Intelligence](assets/student_intelligence.png)
+
+### 3. Smart Intervention Centre
+![Smart Intervention Centre](assets/intervention_centre.png)
